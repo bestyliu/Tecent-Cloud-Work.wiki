@@ -5,7 +5,7 @@
 ## Tourist Analytics System
 * Assisting in designing the architectures of the product, including the data-flow diagram, the system architecture, and
 the cloud deployment architecture. The architectures are based on the big data components provided by Tencent Big
-Data Suite (equivalent to Hadoop, Spark, HBase, Hive, and other open-source components) to realize the data
+Data Suite (equivalent to Hadoop ecosystem) to realize the data
 collection, storage, and processing, and are based on cloud products to realize highly available, highly scalable and
 highly secure cloud deployment.
 * Assisting in designing the 5-layer data models of the data warehouse (ODS, DWD, DWS, DM, and ST) according to
