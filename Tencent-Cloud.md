@@ -34,6 +34,16 @@ cultural data to construct more than 1 million SPO triples. And the data visuali
 monitoring of the water conditions of the Grand Canal in various cities through which it flows, such as water level,
 water flow, water level rise, water level forecast, etc.
 
+<a href="https://ibb.co/xY81y2H"><img src="https://i.ibb.co/1MJr306/20221207113713.png" alt="20221207113713" border="0"></a>
+
+<a href="https://ibb.co/X2w8PpX"><img src="https://i.ibb.co/SsLrg0N/20221207113741.png" alt="20221207113741" border="0"></a>
+
+<a href="https://ibb.co/Wt9G25K"><img src="https://i.ibb.co/2N2WkhK/20221207113744.png" alt="20221207113744" border="0"></a>
+
+<a href="https://ibb.co/fFbWmJV"><img src="https://i.ibb.co/Sy2gqSD/20221207113746.png" alt="20221207113746" border="0"></a>
+
+<a href="https://ibb.co/pKybwpt"><img src="https://i.ibb.co/WztG51b/1-drawio.png" alt="1-drawio" border="0"></a>
+
 ***
 
 ## Universal Beijing Resort Android App
@@ -52,5 +62,7 @@ customers from a technical point of view.
 etc. to collect and process data.
 * Responsible for solving technical issues, designing the pressure test, cloud resource configurations, and cloud
 deployment of the system.
+
+<a href="https://ibb.co/hywPTpk"><img src="https://i.ibb.co/kxvRPYp/20221207114236.png" alt="20221207114236" border="0"></a>
 
 
