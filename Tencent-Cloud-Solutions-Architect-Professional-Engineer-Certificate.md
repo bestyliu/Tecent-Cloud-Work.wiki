@@ -1,1 +1,1 @@
-<a href="https://ibb.co/Tmt8dPR"><img src="https://i.ibb.co/Tmt8dPR/Tencent-Cloud-Certificate.jpg" alt="Tencent-Cloud-Certificate" border="0"></a><br /><a target='_blank' href='https://dedupelist.com/'><br />
+<a href="https://ibb.co/Tmt8dPR"><img src="https://i.ibb.co/3BcNQSW/Tencent-Cloud-Certificate.jpg" alt="Tencent-Cloud-Certificate" border="0" /></a><br /><a target='_blank' href='https://dedupelist.com/'><br />
